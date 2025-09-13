@@ -1,0 +1,16 @@
+[package]
+name = "Decentralized-Recipe-Sharing"
+version = "1.0.0"
+authors = []
+ 
+[addresses]
+MyModule="0x65564325f31678aeeaf217b50e8b36b1a4675dc716a7bb49659d99ba050fb1e7"
+
+
+[dev-addresses]
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
